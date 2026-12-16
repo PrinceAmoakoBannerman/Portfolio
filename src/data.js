@@ -55,6 +55,14 @@ export const projects = [
     image: "/projects/luxelink.jpg",
   },
   {
+    tag: "Web App · 2026",
+    title: "Kamsi",
+    desc: "A portfolio and booking site for a content creator and brand collaborator — showcasing her approach, collaboration packages, and terms, with direct booking via WhatsApp.",
+    stack: ["React", "Vite", "JavaScript", "Vercel"],
+    link: "https://kamsi-portfolio-zeta.vercel.app/",
+    image: "/projects/kamsi.jpg",
+  },
+  {
     tag: "Full-Stack · 2025",
     title: "Asset Management System",
     desc: "A web-based asset management platform for tracking, managing, and organising company assets — from acquisition to disposal, with full lifecycle visibility.",
@@ -69,14 +77,6 @@ export const projects = [
     stack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
     link: "https://audit-two-tau.vercel.app/",
     image: "/projects/audit.jpg",
-  },
-  {
-    tag: "Web App · 2026",
-    title: "StepOut",
-    desc: "An activity and experience discovery app — helping users find their next thing to do, with a clean, focused browsing experience.",
-    stack: ["Next.js", "React", "Tailwind CSS", "Vercel"],
-    link: "https://stepout-black.vercel.app/",
-    image: "/projects/stepout.jpg",
   },
 ];
 
