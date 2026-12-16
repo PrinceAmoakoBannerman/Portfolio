@@ -31,6 +31,14 @@ export const projects = [
     image: "/projects/tuff-afrikan.jpg",
   },
   {
+    tag: "Web App · 2026",
+    title: "Twitchouse Africa",
+    desc: "A website for an Accra-based experiential and campus marketing agency — showcasing its services, campus network, and past work, with clear routes for brands to request proposals and students to join.",
+    stack: ["React", "Vite", "JavaScript", "Vercel"],
+    link: "https://twichouse-africa.vercel.app/",
+    image: "/projects/twitchouse-africa.jpg",
+  },
+  {
     tag: "E-Commerce · 2026",
     title: "Hair Xcellence",
     desc: "A luxury storefront for an Accra-based wig brand — shop human hair wigs, bundles and closures, or customise every detail of a wig, hand-finished and delivered worldwide.",
